@@ -10,7 +10,6 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 ### Experience
 
-- **Data center research intern** (2025 to present). Power-distribution bottlenecks and grid strain from large-scale data centers, including generation-and-tie planning for how new load connects to the grid. Held under confidentiality.
 - **Power-systems modeling, grid infrastructure** (2025 to present). Power-flow simulations for grid infrastructure design, and the engineering reports that inform decisions like line selection and routing. Held under confidentiality.
 
 ### Papers and talks

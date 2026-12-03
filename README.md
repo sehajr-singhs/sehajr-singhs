@@ -17,6 +17,7 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 | | |
 |---|---|
+| [Certified thermal twin](https://sehajr-singhs.github.io/transformer-thermal-twin/) | a neural operator for a transformer's winding hot spot, and a certified, aging-aware overload rating |
 | [Certify or reject](https://sehajr-singhs.github.io/genco-certify/) | an AC check for a grid foundation model's outage predictions, 0 false certifies on 989 cases |
 | [Certified voltage control](https://sehajr-singhs.github.io/verified-voltage-control/) | exact and neural voltage-band certificates for AI data centers on a distribution feeder |
 | [AI UPS ramp certificate](https://sehajr-singhs.github.io/ai-ups-cert/) | a battery controller proven to keep an AI campus's grid ramp and voltage in limits, for every load |

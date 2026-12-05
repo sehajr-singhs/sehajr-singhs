@@ -6,7 +6,7 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 - **Certified Interconnection.** An open study engine that works out how much new generation or load the grid can take, for each request and for whole clusters asking at once, and which fast answers can be trusted without a full study. Built on Power Grid Model. [certified-interconnection.github.io](https://certified-interconnection.github.io/)
 - **Certified neural Lyapunov functions**, with Prof. Wenqi Cui at NYU Tandon. Putting a sound verifier inside training, so a learned stability certificate for the grid is proven over a region instead of sampled. [Project page](https://sehajr-singhs.github.io/neural-lyapunov/)
-- **Open source.** I added the IEEE 118-bus validation case to [Power Grid Model], Alliander's open-source power-flow solver,(https://github.com/PowerGridModel/power-grid-model/pull/1720) (merged) and its [24-hour time-series version](https://github.com/PowerGridModel/power-grid-model/pull/1739) (approved), and I'm working with the OpenGridFM maintainers at IBM Research and Hydro-Québec on a [certify-or-reject check](https://sehajr-singhs.github.io/genco-certify/) for their grid foundation model.
+- **Open source.** I added the IEEE 118-bus validation case to [Power Grid Model](https://github.com/PowerGridModel/power-grid-model/pull/1720), Alliander's open-source power-flow solver (merged), and its [24-hour time-series version](https://github.com/PowerGridModel/power-grid-model/pull/1739) (approved), and I'm working with the OpenGridFM maintainers at IBM Research and Hydro-Québec on a [certify-or-reject check](https://sehajr-singhs.github.io/genco-certify/) for their grid foundation model.
 
 ### Experience
 

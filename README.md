@@ -6,7 +6,7 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 - **Certified Interconnection.** An open study engine that works out how much new generation or load the grid can take, for each request and for whole clusters asking at once, and which fast answers can be trusted without a full study. Built on Power Grid Model. [certified-interconnection.github.io](https://certified-interconnection.github.io/)
 - **Certified neural Lyapunov functions**, with Prof. Wenqi Cui at NYU Tandon. Putting a sound verifier inside training, so a learned stability certificate for the grid is proven over a region instead of sampled. [Project page](https://sehajr-singhs.github.io/neural-lyapunov/)
-- **Open source.** I added the IEEE 118-bus validation case to [Power Grid Model](https://github.com/PowerGridModel/power-grid-model/pull/1720) (merged), and I'm working with the OpenGridFM maintainers at IBM Research and Hydro-Québec on a [certify-or-reject check](https://sehajr-singhs.github.io/genco-certify/) for their grid foundation model.
+- **Open source.** I added the IEEE 118-bus validation case to [Power Grid Model](https://github.com/PowerGridModel/power-grid-model/pull/1720) (merged) and its [24-hour time-series version](https://github.com/PowerGridModel/power-grid-model/pull/1739) (approved), and I'm working with the OpenGridFM maintainers at IBM Research and Hydro-Québec on a [certify-or-reject check](https://sehajr-singhs.github.io/genco-certify/) for their grid foundation model.
 
 ### Experience
 
@@ -25,6 +25,7 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 | Project | |
 |---|---|
 | [Certify or reject](https://sehajr-singhs.github.io/genco-certify/) · [code](https://github.com/sehajr-singhs/genco-certify) | an AC check on a grid foundation model's outage predictions: 609 of 989 certified, 0 wrong |
+| [Certified AI UPS](https://sehajr-singhs.github.io/ai-ups-cert/) · [code](https://github.com/sehajr-singhs/ai-ups-cert) | a proved grid-side ramp limit for AI training campuses, battery sizing within 1.43x of a lower bound, and a fleet that damps the grid |
 | [Certified voltage control](https://sehajr-singhs.github.io/verified-voltage-control/) · [code](https://github.com/sehajr-singhs/verified-voltage-control) | exact and CROWN-certified voltage guarantees for AI data centers on a distribution feeder |
 | [Compositional grid certificates](https://sehajr-singhs.github.io/compositional-grid-certs/) · [code](https://github.com/sehajr-singhs/compositional-grid-certs) | per-machine stability certificates on the lossy 39-bus system, and an audit of my own verifier |
 | [Operator](https://sehajr-singhs.github.io/operator/) · [code](https://github.com/sehajr-singhs/operator) | stability certificates that age with the machine they control |

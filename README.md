@@ -15,28 +15,38 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 ### Papers and talks
 
 - *Learning Lyapunov Functions for Power System Transient Stability: Neural Verification and Retraining*, with W. Cui. Tackling Climate Change with ML workshop, **NeurIPS 2026** (accepted). [Paper](https://openreview.net/forum?id=iAKq71lqO6) · [Talk](https://recorder-v3.slideslive.com/#/share?share=116446&s=fd9fdaa4-98a6-4110-9763-871531f9ce8b) · [Slides](https://sehajr-singhs.github.io/share/tccml/TCCML-talk-Singh-Cui.pdf)
-- A few papers under review at the **IEEE PES General Meeting 2027**. Full list on [my site](https://sehajr-singhs.github.io/).
+- *Certified Capacity Screening for Generation Interconnection Queues*. IEEE PES General Meeting 2027 (under review). [Paper](https://sehajr-singhs.github.io/papers/pesgm2027-certified-interconnection-screen.pdf)
+- *Where the Dimension Wall Is: Sound Stochastic Lyapunov Certificates with Audited Enclosures*. L4DC 2027 (under review). [Paper](https://sehajr-singhs.github.io/papers/l4dc2027-dimension-wall.pdf)
 - **Talk, PJM Applied Innovation** (Oct 2026): *A certified screen for the interconnection study step.* How much a bus can take in about 1.4 ms instead of hundreds of power-flow solves, with a certificate that says which answers to trust and which to send to a full study. [Slides](https://sehajr-singhs.github.io/share/pjm/PJM-Certified-Screen.pdf)
+- Full list, with manuscripts, on [my site](https://sehajr-singhs.github.io/).
 
 ### Projects
 
-**Certified control and verification for the grid**
+**Trusting fast grid answers**
 
 | Project | |
 |---|---|
-| [Certify or reject](https://sehajr-singhs.github.io/genco-certify/) · [code](https://github.com/sehajr-singhs/genco-certify) | an AC check on a grid foundation model's outage predictions: 609 of 989 certified, 0 wrong |
-| [Certified AI UPS](https://sehajr-singhs.github.io/ai-ups-cert/) · [code](https://github.com/sehajr-singhs/ai-ups-cert) | a proved grid-side ramp limit for AI training campuses, battery sizing within 1.43x of a lower bound, and a fleet that damps the grid |
+| [Certified Interconnection](https://certified-interconnection.github.io/) · [code](https://github.com/certified-interconnection/grid-engine) | per-request and cluster capacity under outages, with a calibrated screen that knows when to defer |
 | [Certified voltage control](https://sehajr-singhs.github.io/verified-voltage-control/) · [code](https://github.com/sehajr-singhs/verified-voltage-control) | exact and CROWN-certified voltage guarantees for AI data centers on a distribution feeder |
-| [Compositional grid certificates](https://sehajr-singhs.github.io/compositional-grid-certs/) · [code](https://github.com/sehajr-singhs/compositional-grid-certs) | per-machine stability certificates on the lossy 39-bus system, and an audit of my own verifier |
-| [Operator](https://sehajr-singhs.github.io/operator/) · [code](https://github.com/sehajr-singhs/operator) | stability certificates for electromechanical machines (motors, generators) that age with the machine they control |
-| [Stochastic Lyapunov bounds](https://sehajr-singhs.github.io/stochastic-latent-bounds/) · [code](https://github.com/sehajr-singhs/stochastic-latent-bounds) | a sound verifier for learned stochastic dynamics, and the audit that overturned its headline |
+| [Certify or reject](https://sehajr-singhs.github.io/genco-certify/) · [code](https://github.com/sehajr-singhs/genco-certify) | an AC check on a grid foundation model's outage predictions: 609 of 989 certified, 0 wrong |
 
-**With Prof. Cui**
+**Proving stability**
 
 | Project | |
 |---|---|
-| [Certified training for neural Lyapunov functions](https://sehajr-singhs.github.io/neural-lyapunov/) · [code](https://github.com/sehajr-singhs/certified-training-lyapunov) | the verifier inside training: a certified square of side 2.5 on every seed, vs 1.8 for counterexample repair |
-| [Certified neural Lyapunov functions](https://github.com/sehajr-singhs/certified-neural-lyapunov) | the starting point: 200,000 random tests passed, and a targeted search still found failures |
+| [Certified training for neural Lyapunov functions](https://sehajr-singhs.github.io/neural-lyapunov/) · [code](https://github.com/sehajr-singhs/certified-training-lyapunov) | with Prof. Cui: the verifier inside training, a certified square of side 2.5 on every seed vs 1.8 for counterexample repair |
+| [Certified neural Lyapunov functions](https://github.com/sehajr-singhs/certified-neural-lyapunov) | with Prof. Cui: the starting point, 200,000 random tests passed and a targeted search still found failures |
+| [Compositional grid certificates](https://sehajr-singhs.github.io/compositional-grid-certs/) · [code](https://github.com/sehajr-singhs/compositional-grid-certs) | per-machine stability certificates on the lossy 39-bus system, and an audit of my own verifier |
+| [Stochastic Lyapunov bounds](https://sehajr-singhs.github.io/stochastic-latent-bounds/) · [code](https://github.com/sehajr-singhs/stochastic-latent-bounds) | a sound verifier for learned stochastic dynamics, and the audit that overturned its headline |
+| [Operator](https://sehajr-singhs.github.io/operator/) · [code](https://github.com/sehajr-singhs/operator) | stability certificates for electromechanical machines (motors, generators) that age with the machine they control |
+
+**Also**
+
+| Project | |
+|---|---|
+| [MIT THINK proposal](https://sehajr-singhs.github.io/mit-think-proposal/) · [code](https://github.com/sehajr-singhs/mit-think-proposal) | semifinalist (top 29 of 1,042): an inverter-fed induction motor that models and re-tunes itself as it ages |
+| [MANTA in TokaMaker](https://github.com/sehajr-singhs/columbia-shp-manta) | Columbia SHP: rebuilding a negative-triangularity tokamak equilibrium, within about 5% of the published design |
+| [Power Grid Model contributions](https://github.com/PowerGridModel/power-grid-model/pull/1720) · [scripts](https://github.com/sehajr-singhs/pgm-ieee118-scripts) | the IEEE 118-bus validation case (merged) and its 24-hour version (approved) |
 
 ### Outside of research
 

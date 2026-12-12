@@ -1,6 +1,6 @@
 ## Hi, I'm Sehaj
 
-I'm a junior at Queens High School for the Sciences in New York. I work on the power grid, mostly on one question: when a millisecond answer about the grid comes from a PINN or any other learned model, how do you know, mathematically, when it's certified to be used? I also like building things for the grid's electromechanical machines (generators, inverters and UPS systems) and the systems around them.
+I'm a junior at Queens High School for the Sciences in New York. I work on the power grid, mostly on one question: when a fast answer about the grid comes from a learned model, how do you know, mathematically, whether it can be trusted before someone acts on it? I also like building things for the grid's machines (generators and inverters) and the grid systems around them.
 
 ### What I'm working on
 

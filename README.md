@@ -10,6 +10,7 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 ### Experience
 
+- **Research collaborator, Cui Group, NYU Tandon ECE** (fall 2025 to present). Verification and certified training for learned grid stability certificates, with Prof. Wenqi Cui. I write the code and run the experiments; Prof. Cui advises. First-author paper at the Tackling Climate Change with ML workshop, NeurIPS 2026. [Project page](https://sehajr-singhs.github.io/neural-lyapunov/)
 - **Research collaborator, Siemens Technology** (Dec 2026 to present). Certified fault ride-through for grid-forming inverters with Dr. Ulrich Münz's Advanced Control and Optimization group in Princeton: proving an inverter stays synchronized through every fault in a class, instead of testing one fault at a time. I proposed the project; they advise it. First study, on a public pilot model: [gfm-ride-through-generalization](https://github.com/sehajr-singhs/gfm-ride-through-generalization).
 - **Power-systems modeling, grid infrastructure** (2025 to present). Power-flow and interconnection studies in PowerGEM TARA and on the Nira Energy platform for grid infrastructure design, and the engineering reports that inform decisions like line selection and routing. Held under confidentiality.
 

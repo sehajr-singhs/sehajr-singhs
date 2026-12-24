@@ -6,10 +6,11 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 - **Certified Interconnection.** An open study engine that works out how much new generation or load the grid can take, for each request and for whole clusters asking at once, and which fast answers can be trusted without a full study. Built on Power Grid Model. [certified-interconnection.github.io](https://certified-interconnection.github.io/)
 - **Certified neural Lyapunov functions**, with Prof. Wenqi Cui at NYU Tandon. Putting a sound verifier inside training, so a learned stability certificate for the grid is proven over a region instead of sampled. [Project page](https://sehajr-singhs.github.io/neural-lyapunov/)
-- **Open source.** I added the IEEE 118-bus validation case to [Power Grid Model](https://github.com/PowerGridModel/power-grid-model/pull/1720), Alliander's open-source power-flow solver (merged), and its [24-hour time-series version](https://github.com/PowerGridModel/power-grid-model/pull/1739) (approved), and I'm working with the OpenGridFM maintainers at IBM Research and Hydro-Québec on a [certify-or-reject check](https://sehajr-singhs.github.io/genco-certify/) for their grid foundation model.
+- **Open source.** I added the IEEE 118-bus validation case to [Power Grid Model](https://github.com/PowerGridModel/power-grid-model/pull/1720), Alliander's open-source power-flow solver (merged), and its [24-hour time-series version](https://github.com/PowerGridModel/power-grid-model/pull/1739) (merged), and I'm working with the OpenGridFM maintainers at IBM Research and Hydro-Québec on a [certify-or-reject check](https://sehajr-singhs.github.io/genco-certify/) for their grid foundation model.
 
 ### Experience
 
+- **Research collaborator, Siemens Technology** (Dec 2026 to present). Certified fault ride-through for grid-forming inverters with Dr. Ulrich Münz's Advanced Control and Optimization group in Princeton: proving an inverter stays synchronized through every fault in a class, instead of testing one fault at a time. I proposed the project; they advise it. First study, on a public pilot model: [gfm-ride-through-generalization](https://github.com/sehajr-singhs/gfm-ride-through-generalization).
 - **Power-systems modeling, grid infrastructure** (2025 to present). Power-flow and interconnection studies in PowerGEM TARA and on the Nira Energy platform for grid infrastructure design, and the engineering reports that inform decisions like line selection and routing. Held under confidentiality.
 
 ### Papers and talks
@@ -46,7 +47,7 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 |---|---|
 | [MIT THINK proposal](https://sehajr-singhs.github.io/mit-think-proposal/) · [code](https://github.com/sehajr-singhs/mit-think-proposal) | semifinalist (top 29 of 1,042): an inverter-fed induction motor that models and re-tunes itself as it ages |
 | [MANTA in TokaMaker](https://github.com/sehajr-singhs/columbia-shp-manta) | Columbia SHP: rebuilding a negative-triangularity tokamak equilibrium, within about 5% of the published design |
-| [Power Grid Model contributions](https://github.com/PowerGridModel/power-grid-model/pull/1720) · [scripts](https://github.com/sehajr-singhs/pgm-ieee118-scripts) | the IEEE 118-bus validation case (merged) and its 24-hour version (approved) |
+| [Power Grid Model contributions](https://github.com/PowerGridModel/power-grid-model/pull/1720) · [scripts](https://github.com/sehajr-singhs/pgm-ieee118-scripts) | the IEEE 118-bus validation case and its 24-hour version (both merged) |
 
 ### Outside of research
 

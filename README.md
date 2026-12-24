@@ -15,10 +15,11 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 
 ### Papers and talks
 
-- *Learning Lyapunov Functions for Power System Transient Stability: Neural Verification and Retraining*, with W. Cui. Tackling Climate Change with ML workshop, **NeurIPS 2026** (accepted). [Paper](https://openreview.net/forum?id=iAKq71lqO6) · [Talk](https://recorder-v3.slideslive.com/#/share?share=116446&s=fd9fdaa4-98a6-4110-9763-871531f9ce8b) · [Slides](https://sehajr-singhs.github.io/share/tccml/TCCML-talk-Singh-Cui.pdf)
+- *Learning Lyapunov Functions for Power System Transient Stability: Neural Verification and Retraining*, with W. Cui. Tackling Climate Change with ML workshop, **NeurIPS 2026** (presented December 11, 2026, talk and poster). [Paper](https://openreview.net/forum?id=iAKq71lqO6) · [Talk](https://recorder-v3.slideslive.com/#/share?share=116446&s=fd9fdaa4-98a6-4110-9763-871531f9ce8b) · [Slides](https://sehajr-singhs.github.io/share/tccml/TCCML-talk-Singh-Cui.pdf)
 - *Certified Capacity Screening for Generation Interconnection Queues*. IEEE PES General Meeting 2027 (under review). [Paper](https://sehajr-singhs.github.io/papers/pesgm2027-certified-interconnection-screen.pdf)
-- *Where the Dimension Wall Is: Sound Stochastic Lyapunov Certificates with Audited Enclosures*. L4DC 2027 (under review). [Paper](https://sehajr-singhs.github.io/papers/l4dc2027-dimension-wall.pdf)
 - **Talk, PJM Applied Innovation** (Oct 2026): *A certified screen for the interconnection study step.* How much a bus can take in about 1.4 ms instead of hundreds of power-flow solves, with a certificate that says which answers to trust and which to send to a full study. [Slides](https://sehajr-singhs.github.io/share/pjm/PJM-Certified-Screen.pdf)
+- **Talk, Siemens Technology** (Dec 2026): *Certified ride-through for grid-forming inverters.* The first result and a 12-week plan, presented to the Advanced Control and Optimization group in Princeton; the collaboration started from this meeting.
+- **Talk, GridFM developers meeting** (2026): *Certify or reject for GENCO.* The physics check on a grid foundation model's predictions, presented to the OpenGridFM developers at IBM Research and Hydro-Québec.
 - Full list, with manuscripts, on [my site](https://sehajr-singhs.github.io/).
 
 ### Projects
@@ -38,7 +39,6 @@ I'm a junior at Queens High School for the Sciences in New York. I work on the p
 | [Certified training for neural Lyapunov functions](https://sehajr-singhs.github.io/neural-lyapunov/) · [code](https://github.com/sehajr-singhs/certified-training-lyapunov) | with Prof. Cui: the verifier inside training, a certified square of side 2.5 on every seed vs 1.8 for counterexample repair |
 | [Certified neural Lyapunov functions](https://github.com/sehajr-singhs/certified-neural-lyapunov) | with Prof. Cui: the starting point, 200,000 random tests passed and a targeted search still found failures |
 | [Compositional grid certificates](https://sehajr-singhs.github.io/compositional-grid-certs/) · [code](https://github.com/sehajr-singhs/compositional-grid-certs) | per-machine stability certificates on the lossy 39-bus system, and an audit of my own verifier |
-| [Stochastic Lyapunov bounds](https://sehajr-singhs.github.io/stochastic-latent-bounds/) · [code](https://github.com/sehajr-singhs/stochastic-latent-bounds) | a sound verifier for learned stochastic dynamics, and the audit that overturned its headline |
 | [Operator](https://sehajr-singhs.github.io/operator/) · [code](https://github.com/sehajr-singhs/operator) | stability certificates for electromechanical machines (motors, generators) that age with the machine they control |
 
 **Also**
